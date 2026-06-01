@@ -259,15 +259,15 @@ function Footer() {
       <span className="footer__left">© {new Date().getFullYear()} Глеб Костенко · Санкт-Петербург</span>
       <a
         className="footer__credit"
-        href="https://tellychko.ru"
+        href="https://atelier-yat.vercel.app"
         target="_blank"
         rel="noreferrer"
-        title="Разработка сайта"
+        title="Atelier {Ѣ} — цифровая мастерская"
       >
         <span>Разработка сайта</span>
         <img
           src="/images/dev-logo.png"
-          alt="TS"
+          alt="Atelier Ѣ"
           className="footer__credit-logo"
           onError={(e) => {
             const el = e.currentTarget
@@ -276,7 +276,7 @@ function Footer() {
             if (fallback) fallback.style.display = 'inline'
           }}
         />
-        <span className="footer__credit-fallback">TS</span>
+        <span className="footer__credit-fallback">Ѣ</span>
         <span className="footer__year">2026</span>
       </a>
     </footer>
