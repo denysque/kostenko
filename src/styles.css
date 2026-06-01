@@ -94,6 +94,12 @@ button { font: inherit; }
   filter: grayscale(100%) contrast(1.05) brightness(0.85);
   z-index: 0;
 }
+@media (max-width: 720px) {
+  .hero__media {
+    background-size: auto 130%;
+    background-position: 50% 28%;
+  }
+}
 .hero__overlay {
   position: absolute;
   inset: 0;
